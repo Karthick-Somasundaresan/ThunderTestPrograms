@@ -1,0 +1,258 @@
+{"resolutions":{
+"badger.getDeviceId":{
+"alias":"org.rdk.Badger",
+"useComRpc": true
+},
+        "badger.getDeviceName": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.info": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.deviceCapabilities": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.networkConnectivity": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.shutdown": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.showToaster": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.dismissLoadingScreen": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.getPayload": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.onLaunch": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.navigateToCompanyPage": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.promptEmail": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.showPinOverlay": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.settings": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.subscribeToSettings": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.entitlementsAccountLink": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.mediaEventAccountLink": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.launchpadAccountLink": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.compareAppSettings": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.xifa": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.appStoreId": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.limitAdTracking": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.deviceAdAttributes": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.initObject": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.appAuth": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.xscd": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.refreshPlatformAuthToken": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.OAuthBearerToken": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.getOat": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.getXact": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.deeplink": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.navigateToEntityPage": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.navigateToFullScreenVideo": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.resizeVideo": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.logMoneyBadgerLoaded": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.getSystemInfo": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.metricsHandler": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "badger.localizationPostalCode": {
+            "alias": "org.rdk.Badger",
+            "useComRpc": true
+        },
+        "Discovery.clearContentAccess": {
+            "alias": "org.rdk.FbDiscovery.clearContentAccess",
+            "includeContext": true
+        },
+        "Discovery.contentAccess": {
+            "alias": "org.rdk.XvpClient",
+            "useComRpc": true
+        },
+        "Discovery.entitlements": {
+            "alias": "org.rdk.FbDiscovery",
+            "useComRpc": true
+        },
+        "xvpsession.setcontentaccess": {
+            "alias": "org.rdk.XvpClient",
+            "useComRpc": true
+        },
+        "Profile.flags": {
+            "alias": "org.rdk.FbEntos",
+             "useComRpc": true
+        },
+        "Profile.approvePurchase": {
+            "alias": "org.rdk.LaunchDelegate",
+            "useComRpc": true
+        },
+        "Profile.approveContentRating": {
+            "alias": "org.rdk.LaunchDelegate",
+            "useComRpc": true
+        },
+        "PinChallenge.challengeResponse": {
+            "alias": "org.rdk.LaunchDelegate",
+            "additionalContext": {
+                "capability": "PinChallenge.challenge",
+                "providerType": "result"
+            }
+        },
+        "PinChallenge.challengeError": {
+            "alias": "org.rdk.LaunchDelegate",
+            "additionalContext": {
+                "capability": "PinChallenge.challenge",
+                "providerType": "error"
+            }
+        },
+        "secondscreen.friendlyName": {
+            "alias": "org.rdk.AppGatewayCommon",
+            "useComRpc": true
+        },
+        "localization.postalCode": {
+            "alias": "org.rdk.FbEntos",
+            "useComRpc": true
+        },
+        "Account.policyIdentifierAlias": {
+            "alias": "org.rdk.FbEntos",
+            "useComRpc": true
+        },
+        "Account.setPolicyIdentifierAlias": {
+            "alias": "org.rdk.FbEntos",
+            "useComRpc": true
+        },
+        "Account.onPolicyIdentifierAliasChanged": {
+            "alias": "org.rdk.FbEntos",
+            "event": "Account.onPolicyIdentifierAliasChanged"
+        },
+        "Localization.onLocalityChanged": {
+            "alias": "org.rdk.LaunchDelegate",
+            "event": "Localization.onLocalityChanged"
+        },
+        "Localization.onPostalCodeChanged": {
+            "alias": "org.rdk.LaunchDelegate",
+            "event": "Localization.onPostalCodeChanged"
+        },
+        "Authentication.root": {
+            "alias": "org.rdk.FbEntos",
+            "useComRpc": true
+        },
+        "Authentication.device": {
+            "alias": "org.rdk.FbEntos",
+            "useComRpc": true
+        },
+        "Authentication.session": {
+            "alias": "org.rdk.FbEntos",
+            "useComRpc": true
+        },
+        "Authentication.token": {
+            "alias": "org.rdk.FbEntos",
+            "useComRpc": true
+        },
+        "UserGrants.grant": {
+            "alias": "org.rdk.LaunchDelegate",
+            "useComRpc": true
+        },
+        "UserGrants.deny": {
+            "alias": "org.rdk.LaunchDelegate",
+            "useComRpc": true
+        },
+        "UserGrants.request": {
+            "alias": "org.rdk.LaunchDelegate",
+            "useComRpc": true
+        },
+        "Discovery.onSignOut": {
+            "alias": "org.rdk.LaunchDelegate",
+            "event": "Discovery.onSignOut"
+        }
+    }
+}
+
